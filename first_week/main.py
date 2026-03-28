@@ -1,0 +1,44 @@
+print("Bienvenido al registro de ventas!\n")
+
+all_data = [] # Global list to store all sale dictionaries
+end = "no"
+
+def sales_log():
+    name=input("Ingrese nombre del producto: ")
+    price=float(input("Ingrese el precio del producto: "))
+    while price <= 0:
+        price=float(input("El valor debe ser superior a 0.\nIngrese cantidad nuevamente "))
+    amount=int(input("Ingrese cantidad: "))
+    while amount <= 0:
+        amount=int(input("Debe de ingresar un minimo de '1' producto.\nIngrese la cantidad nuevamente: "))
+    total=(price*amount)
+    print(f"Subtotal:{total}")
+    s_log={
+        "name": name,
+        "price": price,
+        "amount":amount,
+        "total":total
+    }
+    all_data.append(s_log)
+
+def summary():
+    print("\nResumen de ventas.\n")
+    for i in all_data:     # Iterate through the list of dictionaries to print each item's details
+        print(f"producto: {i['name']}\n\nvalor unitario: {i['price']}\ncantidad: {i['amount']}\n\ntotal: {i['total']}.\n\n") 
+
+def total_s():
+    f_total= sum(i["total"] for i in all_data) 
+    print(f"El total recaudado en las ventas es: {f_total}")
+    
+
+try:     # Loop remains active until the user types "si" (yes)
+    while end != "si":
+        sales_log()
+        end=input("Desea finalizar de digitar?: ")
+
+    # Generate the final reports after data entry is complete    
+    summary()
+    total_s()
+    print("Gracias por usar el sistema de registro!")
+except:
+    print("Error: se ingreso un valor invalido intenten nuevamente.")
