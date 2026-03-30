@@ -1,52 +1,53 @@
 # 📦 Python Module - Riwi (Inventory & Sales Systems)
 
-Este repositorio contiene el progreso y los proyectos desarrollados durante el módulo de Python en **Riwi**. El proyecto ha evolucionado desde scripts básicos de consola hasta un sistema modular con persistencia de datos.
+This repository contains the progress and projects developed during the Python module at Riwi. The project has evolved from basic console scripts to a modular system with data persistence.
 
-## 📅 Entregables por Semana
+## 📅 Weekly Deliverables
 
-### 🔹 Semana 1: Registro de Ventas Básico
-Primer acercamiento a la lógica de programación en Python, enfocado en la captura y validación de datos.
-*   **Requerimientos cumplidos**:
-    *   Solicitud obligatoria de: **Nombre, Precio y Cantidad**.
-    *   **Validación de datos**: Bucles `while` para reintentar la entrada si el precio o cantidad son menores o iguales a cero.
-    *   **Cálculo preciso**: Procesamiento automático del costo total por producto.
-    *   **Diagrama de Flujo**: Diseño que refleja las fases de Entrada, Procesamiento y Salida.
-    *   **Código Limpio**: Estructura comentada y sin errores de sintaxis.
+### 🔹 Week 1: Basic Sales Registry
+Initial approach to programming logic in Python, focusing on data capture and validation.
 
-### 🔹 Semana 2: Sistema de Inventario Modular
-Evolución hacia una aplicación más compleja utilizando estructuras de datos avanzadas y modularización.
-*   **Requerimientos cumplidos**:
-    *   **Menú Interactivo**: Ciclo principal que mantiene el programa activo hasta que el usuario decide salir.
-    *   **Estructura de Datos**: Almacenamiento de productos mediante una **Lista de Diccionarios**.
-    *   **Manejo de Errores**: Uso de bloques `try-except` para gestionar opciones inválidas sin cerrar el programa.
-    *   **Cálculos de Inventario**: Función para mostrar el valor total acumulado y el conteo de productos registrados.
-    *   **Modularización**: Código dividido en funciones independientes, altamente legible y comentado en inglés.
+*   **Requirements met**:
+    *   Mandatory input for:  **Name, Price, and Quantity**.
+    *   **Data Validation**:while loops to retry input if price or quantity are less than or equal to zero.
+    *   **Accurate Calculation:**: Automatic processing of the total cost per product.
+    *   **Flowchart**: Design reflecting Input, Processing, and Output phases.
+    *   **Clean Code**: Commented structure with no syntax errors.
 
-### 🔹 Proyecto Final (Actual): Sistema Extendido
-El sistema actual integra todas las funciones anteriores y añade:
-*   **Búsqueda y Actualización**: Localización y modificación de productos existentes.
-*   **Eliminación Segura**: Borrado de items sin afectar la integridad de la lista.
-*   **Persistencia CSV**: Funciones para `Guardar` y `Cargar` datos desde archivos externos, evitando la pérdida de información al cerrar el programa.
+### Week 2: Modular Inventory System
+Evolution toward a more complex application using advanced data structures and modularization.
+*   **Requirements met**:
+    *   **Interactive Menu**:Main loop that keeps the program active until the user chooses to exit.
+    *   **Data Structure**: Product storage using a **List of Dictionaries**.
+    *   **Error Handling**: Use of `try-except` blocks to manage invalid options without crashing the program.
+    *   **CInventory Calculations**: Function to display the total accumulated value and the count of registered products.
+    *   **Modularization**: Code divided into independent functions, highly readable and commented in English.
 
-## 🚀 Cómo ejecutar los programas
-Cada semana tiene su propio punto de entrada o está integrada en el flujo principal:
+### 🔹 Final Project (Current):
+The current system integrates all previous features and adds:
+*   **Search and Update:**: Locating and modifying existing products.
+*   **Safe Deletion:**:  Removing items without affecting the integrity of the list.
+*   **CSV Persistence:**: Functions to  `Save` and `Load`  data from external files, preventing data loss when closing the program.
+  
+## 🚀  How to Run the Programs
+Each week has its own entry point or is integrated into the main flow:
 
-1.  **Clonar el repositorio**:
+1.  **Clone the repository**:
     ```bash
     git clone https://github.com/Python_module_riwi.git
     ```
-2.  **Ejecutar el programa principal**:
+2.  **Run the main program**:
     ```bash
     python main.py
     ```
 
-## 🛠️ Tecnologías utilizadas
-*   **Lenguaje**: Python 3.x
-*   **Librerías**: `csv` (manejo de datos), `os` (verificación de archivos), `math`.
-*   **Control de Versiones**: Git & GitHub.
+## 🛠️ Technologies Used
+*   **Language**: Python 3.x
+*   **Libraries**: `csv` (data management), `os` (file verification), `math`.
+*   **Version Control**: Git & GitHub.
 
-## 👤 Autor
+## 👤 Author
 *   **Mauricio Onofre** - [onomauri](https://github.com)
 
 ---
-*Proyectos desarrollados para Riwi - 2026*
+*Projects developed for Riwi - 2026*
